@@ -1,0 +1,18 @@
+[
+  {"id": 1, "issuer": "BASF", "type": "figure", "question": "What was free cash flow in Q3 2026?", "expected_pages": [4, 10, 30], "accepted": ["523"]},
+  {"id": 2, "issuer": "BASF", "type": "table", "question": "What was free cash flow for January to September 2026?", "expected_pages": [4], "accepted": ["1,040"]},
+  {"id": 3, "issuer": "BASF", "type": "figure", "question": "What was net income in Q3 2026?", "expected_pages": [4, 7, 26, 28], "accepted": ["155"]},
+  {"id": 4, "issuer": "BASF", "type": "figure", "question": "What were sales in Q3 2026?", "expected_pages": [3, 4, 6, 26], "accepted": ["16,360", "16.4"]},
+  {"id": 5, "issuer": "BASF", "type": "figure", "question": "What was EBITDA before special items in Q3 2026?", "expected_pages": [4, 6, 29], "accepted": ["1,643", "1.6"]},
+  {"id": 6, "issuer": "BASF", "type": "figure", "question": "What was net debt at September 30, 2026?", "expected_pages": [4, 9], "accepted": ["16,652", "16.7"]},
+  {"id": 7, "issuer": "BASF", "type": "text_fact", "question": "What credit rating does Standard & Poor's give BASF?", "expected_pages": [10], "accepted": ["A-"]},
+  {"id": 8, "issuer": "BASF", "type": "outlook", "question": "What is the 2026 outlook for EBITDA before special items?", "expected_pages": [3, 12], "accepted": ["7.4"]},
+  {"id": 9, "issuer": "BASF", "type": "text_fact", "question": "Which bonds did BASF repay early in August 2026?", "expected_pages": [5], "accepted": ["750"]},
+  {"id": 10, "issuer": "BASF", "type": "not_in_report", "question": "What is the CEO's favourite food?", "expected_pages": [], "accepted": ["not found"]},
+  {"id": 11, "issuer": "Siemens", "type": "figure", "question": "What was free cash flow from continuing operations for fiscal year 2026?", "expected_pages": [1, 8, 12], "accepted": ["12,133", "12.1"]},
+  {"id": 12, "issuer": "Siemens", "type": "table", "question": "What was the Reconciliation to Consolidated Financial Statements profit in Q4 FY 2026?", "expected_pages": [4, 12, 13], "accepted": ["789"]},
+  {"id": 13, "issuer": "Siemens", "type": "outlook", "question": "What EPS pre PPA does Siemens expect for fiscal 2027?", "expected_pages": [5], "accepted": ["10.20"]},
+  {"id": 14, "issuer": "Siemens", "type": "text_fact", "question": "What dividend per share does Siemens propose?", "expected_pages": [1], "accepted": ["5.50"]},
+  {"id": 15, "issuer": "Siemens", "type": "table", "question": "What is Siemens' industrial net debt to EBITDA ratio?", "expected_pages": [8], "accepted": ["0.3"]},
+  {"id": 16, "issuer": "Siemens", "type": "not_in_report", "question": "How many employees work in the Paris office?", "expected_pages": [], "accepted": ["not found"]}
+]

@@ -1,0 +1,12 @@
+langchain
+langchain-google-genai
+langgraph
+langchain-text-splitters
+pdfplumber
+rank-bm25
+numpy
+pandas
+python-dotenv
+mcp
+langchain-mcp-adapters
+pytest

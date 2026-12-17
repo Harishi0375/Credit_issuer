@@ -1,0 +1,5 @@
+.env
+data/
+*.py
+.git
+__pycache__/

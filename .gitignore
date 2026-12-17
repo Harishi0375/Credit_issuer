@@ -1,0 +1,29 @@
+# Secrets: never commit API keys
+.env
+.env.*
+!.env.example
+
+# Company reports (download them yourself, see README)
+data/reports/*.pdf
+
+# Generated data: rebuilt by the setup commands
+data/store/
+data/market/market.db
+
+# Generated briefs (keep the example if you want to show one)
+reports/*.json
+!reports/example_basf_brief.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

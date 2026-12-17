@@ -1,0 +1,17 @@
+services:
+  agent:
+    build: .
+    image: issuer-agent:latest
+    working_dir: /work
+    # The ONLY host folder the container can see: this project folder
+    volumes:
+      - ./:/work
+    env_file: .env
+    stdin_open: true
+    tty: true
+    # Hardening: no extra Linux capabilities, no privilege escalation, capped memory
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 2g

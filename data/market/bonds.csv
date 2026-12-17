@@ -1,0 +1,5 @@
+issuer,bond_id,coupon,maturity,price,rating,seniority
+Siemens,SIE-2029-DEMO,2.75,2029-09-15,99.20,AA-,senior unsecured
+Siemens,SIE-2033-DEMO,3.375,2033-03-01,98.10,AA-,senior unsecured
+BASF,BAS-2028-DEMO,3.125,2028-06-20,99.60,A-,senior unsecured
+BASF,BAS-2032-DEMO,4.0,2032-11-10,98.40,A-,senior unsecured
